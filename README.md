@@ -30,7 +30,7 @@ Tools and Technologies
 🎓 Education
 University of Manchester
 
-BSc (Hons) Computer Science · September 2025 – June 2028
+BSc (Hons) Computer Science
 
 Relevant modules include:
 
