@@ -45,7 +45,7 @@ Relevant modules include:
 CAIE A-Levels and IGCSEs
 
     Valedictorian
-    Ranked 1st in A-Level examinations
+    Ranked 1st in A-Level examinations at Italian School of Lusaka
 
 🚀 Featured Projects
 Kilburn Building Navigator — UOMaps
