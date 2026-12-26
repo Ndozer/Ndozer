@@ -47,6 +47,32 @@ CAIE A-Levels and IGCSEs
     Valedictorian
     Ranked 1st in A-Level examinations at Italian School of Lusaka
 
+## 🏆 SpyHack 2026
+
+My team, **CrackedEngineers**, won **three awards** at SpyHack 2026, the UK's first student-led intelligence and national security hackathon at The University of Manchester:
+
+- 🥇 **1st place — Going Dark side challenge:** built a decentralised system for communication and navigation when the internet, power and mobile signal fail
+- 🥇 **1st place — Intelligence Evolved side challenge:** built a tool supporting the stages of the intelligence process
+- 🥉 **3rd place — NCC Group Challenge:** cracked Cold War-inspired cryptography and interception challenges
+
+### Domino
+
+**Domino** is a cascade-prediction tool for infrastructure outages. Council staff, utility crews and volunteer responders can report what is working or failing from tablets. Domino predicts what fails next and when, shares the picture across devices with no internet, grid power or mobile signal, and highlights single points of failure for responders.
+
+- **Cascade predictions:** finds single points of failure, ranks repairs and supports what-if failure testing
+- **Fully offline:** tablets sync over Nearby Connections or a phone hotspot
+- **Say what you see:** drafts field reports from speech offline, without a model or network
+- **Source grading:** corroborates reports across devices and ages intelligence as it fades
+- **SITREP:** builds an identical, plain-English situation report from the same log on every device
+
+**Tech:** TypeScript, npm monorepo, Capacitor, React, Android, React + Vite, lightweight base-station server
+
+Team: Ayomide Ojediran and Leena Abigail Dany
+
+[Pitch website](https://lnkd.in/e3vef4FD)
+
+Huge thanks to The Manchester Intelligence Society, Amelia J, Ern Qi Teng, NCC Group, Hackchester and the other organisers and sponsors.
+
 ## 🚀 Featured Projects
 
 ### [Bus Tracker](https://github.com/Ndozer/Bus_Tracker)
