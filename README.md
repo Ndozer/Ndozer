@@ -152,4 +152,5 @@ A browser Rock-Paper-Scissors game against Ndopiwe Bot with a countdown and winn
 A RISC-V assembly game where the player avoids obstacles and reaches the centre target to earn points.
 
 **Tech:** RISC-V Assembly
-💼 ###[LinkedIn](www.linkedin.com/in/ndopiwe-zulu)
+
+💼 [LinkedIn](https://linkedin.com/in/ndopiwe-zulu)
