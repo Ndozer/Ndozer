@@ -71,8 +71,6 @@ Team: Ayomide Ojediran and Leena Abigail Dany
 
 [Pitch website](https://lnkd.in/e3vef4FD)
 
-Huge thanks to The Manchester Intelligence Society, Amelia J, Ern Qi Teng, NCC Group, Hackchester and the other organisers and sponsors.
-
 ## 🚀 Featured Projects
 
 ### [Bus Tracker](https://github.com/Ndozer/Bus_Tracker)
