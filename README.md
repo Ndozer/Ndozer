@@ -47,56 +47,87 @@ CAIE A-Levels and IGCSEs
     Valedictorian
     Ranked 1st in A-Level examinations at Italian School of Lusaka
 
-🚀 Featured Projects
-Kilburn Building Navigator — UOMaps
+## 🚀 Featured Projects
 
-A team-built web application that helps users navigate the University of Manchester's Kilburn Building.
+### [Bus Tracker](https://github.com/Ndozer/Bus_Tracker)
+A public transport dashboard for London and Greater Manchester with journey planning, live departures, and an interactive street map.
 
-Tech: Python, SQLite3, HTML, CSS, JavaScript
-Speechy Writer
+**Tech:** JavaScript, Node.js, HTML, CSS
 
-A Flask application that converts lecture recordings into written notes for easier review.
+### [Speechy Writer](https://github.com/Ndozer/speechy-writer)
+A Flask application that turns lecture or class recordings into transcripts that can be exported as Word or PDF documents.
 
-Tech: Python, Flask, JavaScript, HTML, JSON
-Exchange Rate Prediction Model
+**Tech:** Python, Flask, JavaScript, HTML
 
-A machine learning project that predicts the Zambian Kwacha value of £1 using cleaned Bank of Zambia exchange-rate data.
+### [Video Subtitle Generator](https://github.com/Ndozer/video-subtitle-generator)
+Transcribes spoken dialogue from video and exports an MP4 with multilingual embedded subtitles. Includes a browser editor and Android app.
 
-Tech: Python, pandas, scikit-learn
-Math Solver Web Application
+**Tech:** Python, Faster Whisper, HTML, JavaScript
 
-A web application that solves typed or image-based maths problems using the Nerdamer library.
+### [Pixel](https://github.com/Ndozer/Pixel)
+A personal assistance application designed to help with everyday tasks.
 
-Tech: HTML, CSS, JavaScript
-Language Translator
+**Tech:** C++
 
-A Flask application that detects a user's language and translates text using deep_translator.
+### [Ndops Music](https://github.com/Ndozer/music-player)
+A web music player with YouTube playback, public search, custom playlists, likes, listening history, and removable search history.
 
-Tech: Python, Flask, HTML, CSS
-Web Scraper
+**Tech:** Node.js, JavaScript, YouTube
 
-A Flask application that extracts HTML elements from a URL using BeautifulSoup.
+### [MemsAlbum](https://github.com/Ndozer/album-maker-website)
+A browser-based photo album maker with custom covers, 10 photo pages, 20 captioned slots, and several visual styles.
 
-Tech: Python, Flask, BeautifulSoup, HTML, CSS
-Album Maker
+**Tech:** HTML, CSS, JavaScript
 
-An interactive browser album with custom covers, photo uploads, and turn.js page-flipping effects.
+### [Exchange Rate Data Model](https://github.com/Ndozer/exchange-rate-data-model)
+A Jupyter notebook that cleans and visualises exchange-rate data, examines correlations, and estimates rates with scikit-learn.
 
-Tech: HTML, CSS, JavaScript, jQuery
-Ben 10 RPG
+**Tech:** Python, Jupyter Notebook, pandas, scikit-learn
 
-A Pygame battle game featuring Ben, alien transformations, enemies, health bars, and combat mechanics.
+### [Math Solver](https://github.com/Ndozer/math-solver)
+A browser math solver for typed expressions or equation images, with expression evaluation and OCR support.
 
-Tech: Python, Pygame
-Other Work
+**Tech:** JavaScript, HTML, CSS, Nerdamer, Tesseract.js
 
-    RISC-V assembly programs using registers, memory operations, branching, subroutines, system calls, and optimisation techniques
-    Flappy Spidey JavaScript game
-    Pygame-based RPG
-    Quiz generator REST API
-    QR code generator
-    PyQt5 simple browser
-    SystemVerilog projects
+### [Leet the Interview](https://github.com/Ndozer/LeetCodeInterviewHelper)
+A static interview-preparation site for exploring company-tagged LeetCode questions, difficulty filters, and practice sets.
+
+**Tech:** HTML, CSS, JavaScript
+
+### [Table Tennis](https://github.com/Ndozer/table-tennis)
+A browser table-tennis game where the player competes against the CPU in a first-to-seven match.
+
+**Tech:** JavaScript, HTML, CSS
+
+### [Ben 10 RPG](https://github.com/Ndozer/ben-10-game)
+A Pygame battle game inspired by *Ben 10*, featuring alien transformations, Kevin and Vilgax, health bars, and combat.
+
+**Tech:** Python, Pygame
+
+### [Flappy Spidey](https://github.com/Ndozer/flappy-spidey)
+A canvas-based browser arcade game that sends Spidey through Brooklyn while avoiding moving pipes.
+
+**Tech:** HTML5 Canvas, CSS, JavaScript
+
+### [Quiz Generator](https://github.com/Ndozer/quiz-generator)
+A browser quiz that fetches Open Trivia Database questions, shuffles answers, and reports correct and incorrect selections.
+
+**Tech:** JavaScript, HTML, CSS
+
+### [QR Code Generator](https://github.com/Ndozer/qrcode-generator)
+A Flask web application that creates and downloads QR codes from submitted text.
+
+**Tech:** Python, Flask, QR Code
+
+### [Rock Paper Scissors](https://github.com/Ndozer/rock-paper-scissors)
+A browser Rock-Paper-Scissors game against Ndopiwe Bot with a countdown and winner reveal.
+
+**Tech:** JavaScript, HTML, CSS
+
+### [The Avoid Game](https://github.com/Ndozer/The_Avoid_Game)
+A RISC-V assembly game where the player avoids obstacles and reaches the centre target to earn points.
+
+**Tech:** RISC-V Assembly
 
 📫 Contact
     💼 LinkedIn
